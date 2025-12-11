@@ -1,0 +1,22 @@
+MONTE CARLO PATH-WISE PERFORMANCE (PG-DPO full vs analytic myopic)
+========================================================================
+
+FULL policy
+  CRRA U-mean:   -1.861264e+00
+  CRRA CE:       1.154634
+  Ruin prob:     0.000000e+00
+  E[W_T]:        1.188232
+  Std[W_T]:      0.234953
+  VaR_5%:        0.844938
+  CVaR_5%:       0.780091
+
+MYOPIC policy
+  CRRA U-mean:   -1.854275e+00
+  CRRA CE:       1.163354
+  Ruin prob:     0.000000e+00
+  E[W_T]:        1.199250
+  Std[W_T]:      0.244645
+  VaR_5%:        0.853349
+  CVaR_5%:       0.786164
+
+Difference in CE (full - myopic): -0.008720
